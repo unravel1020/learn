@@ -1,7 +1,8 @@
-TARGET = test1.exe
+CC = gcc
+TARGET = test1
 
 $(TARGET): test1.c
-	cl /nologo /W3 /Fe:$(TARGET) test1.c
+	$(CC) -o $(TARGET) test1.c
 
 clean:
-	del /Q $(TARGET) test1.obj 2>nul
+	rm -f $(TARGET) $(TARGET).exe
